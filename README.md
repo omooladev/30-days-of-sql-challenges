@@ -36,7 +36,7 @@ Each challenge corresponds to a daily breakdown shared on LinkedIn under the has
 │   ├── day-01-price-markup/
 │   │   ├── README.md           # Business scenario, requirements & takeaways
 │   │   └── query.sql           # Commented, production-ready SQL solution
-│   ├── day-02-promotional-discounts/
+│   ├── day-02-promotional-discount/
 │   │   ├── README.md
 │   │   └── query.sql
 │   ├── ...
@@ -90,6 +90,12 @@ Once seeded, `02_seed.sql` automatically verifies table integrity and prints the
 | 01 | Product Logistics Surcharge | [README](./challenges/day-01-price-markup/README.md) | [SQL](./challenges/day-01-price-markup/query.sql) | [View Post](https://lnkd.in/p/eVSn2Q-H) |
 | 02 | Promotional Discount | [README](./challenges/day-02-promotional-discount/README.md) | [SQL](./challenges/day-02-promotional-discount/query.sql) | [View Post](https://lnkd.in/p/er4N83Cf) |
 | 03 | Order Line Item Subtotals | [README](./challenges/day-03-Order-Line-Item-Subtotals/README.md) | [SQL](./challenges/day-03-Order-Line-Item-Subtotals/query.sql) | [View Post](https://lnkd.in/p/eXUGUmJf) |
+| 04 | Sales Tax / VAT Calculations | [README](./challenges/day-04-Sales_Tax_VAT_Calculations/README.md) | [SQL](./challenges/day-04-Sales_Tax_VAT_Calculations/query.sql) | — |
+| 05 | Bulk Packaging & Case Allocation | [README](./challenges/day-05-%20Bulk_Packaging_&_Case_Allocation/README.md) | [SQL](./challenges/day-05-%20Bulk_Packaging_&_Case_Allocation/query.sql) | — |
+| 06 | Packaging Remainders with Modulus | [README](./challenges/day-06-Packaging%20Remainders%20with%20Modulus/README.md) | [SQL](./challenges/day-06-Packaging%20Remainders%20with%20Modulus/query.sql) | — |
+| 07 | Customer Order Spending Summary | [README](./challenges/day-07-customer-order-spending-summary/README.md) | [SQL](./challenges/day-07-customer-order-spending-summary/query.sql) | — |
+| 08 | Exact Location Match | [README](./challenges/day-08-exact_location_match/README.md) | [SQL](./challenges/day-08-exact_location_match/query.sql) | — |
+| 09 | Foreign Entity Filtering | [README](./challenges/day-09-Foreign%20Entity%20Filtering/README.md) | [SQL](./challenges/day-09-Foreign%20Entity%20Filtering/query.sql) | — |
 
 ---
 
